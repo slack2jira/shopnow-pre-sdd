@@ -1,0 +1,14 @@
+{
+  "name": "shopnow",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@shopnow/types && npm run build --workspace=@shopnow/api && npm run build --workspace=@shopnow/web",
+    "dev:api": "npm run dev --workspace=@shopnow/api",
+    "dev:web": "npm run dev --workspace=@shopnow/web"
+  }
+}
